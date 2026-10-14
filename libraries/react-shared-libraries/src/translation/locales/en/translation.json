@@ -1092,5 +1092,6 @@
   "automation_needs_reconnect": "Reconnect this channel to use it",
   "create_a_new_automation": "Create a new automation",
   "automation_mention_keyword": "Tip: ask people to comment {{keyword}} in your post, so they know what to write.",
-  "automation_selected_paused": "This automation is paused. Turn it on in Automations to answer the comments of this post."
+  "automation_selected_paused": "This automation is paused. Turn it on in Automations to answer the comments of this post.",
+  "autopost_tiktok_excluded": "TikTok is not available for Auto Post. Post to TikTok from the calendar instead."
 }

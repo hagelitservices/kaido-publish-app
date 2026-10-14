@@ -1090,5 +1090,6 @@
   "automation_needs_reconnect": "Verbinde diesen Kanal erneut, um diese Automatisierung zu nutzen",
   "create_a_new_automation": "Neue Automatisierung erstellen",
   "automation_mention_keyword": "Tipp: Bitte die Leute in deinem Beitrag, {{keyword}} zu kommentieren, damit sie wissen, was sie schreiben sollen.",
-  "automation_selected_paused": "Diese Automatisierung ist pausiert. Aktiviere sie unter Automatisierungen, um auf die Kommentare zu diesem Beitrag zu antworten."
+  "automation_selected_paused": "Diese Automatisierung ist pausiert. Aktiviere sie unter Automatisierungen, um auf die Kommentare zu diesem Beitrag zu antworten.",
+  "autopost_tiktok_excluded": "TikTok ist bei Auto Post nicht verfügbar. Für TikTok bitte über den Kalender posten."
 }
