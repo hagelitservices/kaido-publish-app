@@ -1148,5 +1148,6 @@
   "stop": "Stoppen",
   "tiktok_music_library_only": "Hier können nur angesagte Titel aus der kommerziellen Musikbibliothek von TikTok hinzugefügt werden. Andere TikTok-Sounds sind nicht verfügbar.",
   "tiktok_music_preview_unavailable": "Vorschau nicht verfügbar",
-  "instagram_audio_preview_unavailable": "Vorschau nicht verfügbar"
+  "instagram_audio_preview_unavailable": "Vorschau nicht verfügbar",
+  "autopost_tiktok_excluded": "TikTok ist bei Auto Post nicht verfügbar. Für TikTok bitte über den Kalender posten."
 }
