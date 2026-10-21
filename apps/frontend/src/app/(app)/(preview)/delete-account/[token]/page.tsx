@@ -6,7 +6,7 @@ import { MantineWrapper } from '@gitroom/react/helpers/mantine.wrapper';
 import { cookies } from 'next/headers';
 
 export const metadata: Metadata = {
-  title: `${isGeneralServerSide() ? 'Postiz' : 'Gitroom'} Delete Account`,
+  title: `${isGeneralServerSide() ? 'Kaido Publish' : 'Gitroom'} Delete Account`,
   description: '',
 };
 
