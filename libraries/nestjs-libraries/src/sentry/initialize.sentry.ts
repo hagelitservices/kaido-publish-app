@@ -187,7 +187,7 @@ export const initializeSentry = (appName: string, allowLogs = false) => {
         },
         contexts: {
           app: {
-            name: `Postiz ${capitalize(appName)}`,
+            name: `Kaido Publish ${capitalize(appName)}`,
           },
         },
       },
