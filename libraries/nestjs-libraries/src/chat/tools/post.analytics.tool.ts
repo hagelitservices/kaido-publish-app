@@ -125,7 +125,7 @@ If the post is published but Postiz does not know its id on the platform, the re
           return {
             output: {
               errors:
-                'The post is published but it is not linked to its post on the platform, link it from the post statistics in the Postiz app',
+                'The post is published but it is not linked to its post on the platform, link it from the post statistics in the Kaido Publish app',
             },
           };
         }
