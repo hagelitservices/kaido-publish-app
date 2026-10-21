@@ -327,7 +327,7 @@ export class UsersService {
         <a href="${this.reviewAskLink(
           userId,
           'review'
-        )}" style="display: inline-block; padding: 8px 16px; border: 1px solid #612bd3; border-radius: 6px; color: #612bd3; font-size: 14px; font-weight: 500; text-decoration: none;">Review us on ${platform}</a>
+        )}" style="display: inline-block; padding: 8px 16px; border: 1px solid #7a9900; border-radius: 6px; color: #7a9900; font-size: 14px; font-weight: 500; text-decoration: none;">Review us on ${platform}</a>
         <div style="margin-top: 12px; font-size: 12px;">
           <a href="${this.reviewAskLink(
             userId,
