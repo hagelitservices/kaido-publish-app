@@ -68,6 +68,7 @@
   "connect_link_automate": "Kaido Publish will automate your {{platform}} account: it can schedule and publish posts on your behalf",
   "connect_link_system": "Everything goes through the Kaido Publish system: your account is added to a Kaido Publish workspace and managed from there",
   "connect_link_redirect": "When you are done you will be sent to {{site}}, a website outside of Kaido Publish",
+  "click_to_exit_global_editing": "Click to write a separate version of this post for this channel",
   "back_to_postiz": "Back to Kaido Publish",
   "not_selectable_page_not_granted_to_postiz": "Not selectable: page not granted to Kaido Publish",
   "you_did_not_grant_postiz_access_to_this_page": "You did not grant Kaido Publish access to this Page in the Facebook dialog.\nReconnect the channel, click Edit settings on the Facebook screen, choose to opt in to current Pages only, and tick this Page together with your other connected Pages.",
